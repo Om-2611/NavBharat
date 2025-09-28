@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "hacker-ring"
+  },
+  "targets": {
+    "hacker-ring": {
+      "hosting": {
+        "kroolo": [
+          "hacker-ring"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

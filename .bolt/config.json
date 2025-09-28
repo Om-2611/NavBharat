@@ -1,3 +1,7 @@
 {
+<<<<<<< HEAD
   "template": "bolt-vite-react-ts"
+=======
+  "template": "vite-shadcn"
+>>>>>>> 087ba06 (Initial commit with server setup and text generation API)
 }
